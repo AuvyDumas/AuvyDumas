@@ -6,6 +6,8 @@
   - [Hosting a Static Website on Azure Blob Storage](https://github.com/AuvyDumas/azure-static-website-lab)
 
   - [Building a Secure 2-Tier Web Application in Azure](https://github.com/AuvyDumas/azure-2-tier-web-app-lab)
+
+  - [Modernizing to SQL PaaS](https://github.com/AuvyDumas/Modernize-to-SQL-PaaS)
   
   - [Creating a Live SOC / HoneyNet in Azure](https://github.com/AuvyuanDumas/Azure-SOC)
    
