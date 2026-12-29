@@ -8,6 +8,8 @@
   - [Building a Secure 2-Tier Web Application in Azure](https://github.com/AuvyDumas/azure-2-tier-web-app-lab)
 
   - [Modernizing to SQL PaaS](https://github.com/AuvyDumas/Modernize-to-SQL-PaaS)
+
+  - [Deploying Azure Networking with Terraform](https://github.com/AuvyDumas/Azure-Terraform-IaC-Lab)
   
   - [Creating a Live SOC / HoneyNet in Azure](https://github.com/AuvyuanDumas/Azure-SOC)
    
